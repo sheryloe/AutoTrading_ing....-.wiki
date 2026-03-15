@@ -1,4 +1,4 @@
-## AI_Auto Wiki
+## Auto_Trading Wiki
 
 ### 시작
 - [[Home|홈]]
